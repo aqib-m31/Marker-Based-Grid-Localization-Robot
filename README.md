@@ -38,3 +38,11 @@ This method of **marker-based localization** ensures that the robot resets its p
 ## Circuit Diagram
 
 ![Circuit Diagram](circuit-diagram.png)
+
+
+## Mentored by
+
+Dr Tawseef Ahmed Teli<br>
+Assistant Professor<br>
+Higher Education Department<br>
+Govt. of Jammu and Kashmir, India
